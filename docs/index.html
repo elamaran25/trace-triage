@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'">
+<title>TraceTriage · Incident review</title><link rel="stylesheet" href="style.css"></head>
+<body><header><div><strong><b>↳</b> TraceTriage</strong><small>AGENT OPERATIONS</small></div>
+<div id="actions"><span>● Local analysis</span></div></header>
+<main><section class="intro"><div><small id="source">SYNTHETIC / STOREFRONT</small>
+<h1>Failure review</h1></div><div id="modes"></div></section>
+<section id="stats" aria-live="polite"></section>
+<section id="desk"><aside><div class="heading">Incident queue</div><div id="queue"></div></aside>
+<article><div id="detail"></div><div class="setting"><label for="cut">Minimum match</label>
+<input type="range" id="cut" min="10" max="100" value="80"><output id="value"></output></div>
+<p>Scores rank similarity. Verify the first failure before assigning an owner.</p></article></section>
+</main><script type="module" src="app.mjs"></script></body></html>
